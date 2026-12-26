@@ -573,7 +573,7 @@ V.cover=()=>`<div class="cov">
  </svg>
  <div class="covIn"><div class="clogo"><img src="img/logo-mark.png" alt="شعار قنوان"><span>قِنوان .. خيرٌ وافِر</span></div>
  <span class="stk">${icon('leaf','sage',14)} الموسم الأول</span>
- <div class="k">- مفكرة الأنشطة التفاعلية ✓ -</div>
+ <div class="k">- مفكرة الأنشطة التفاعلية -</div>
  <h1>مخيم التدبر <span>مع قنوان</span></h1>
  <div class="ssn"><span>موسم البذور</span></div>
  <div class="welc">${waveGirl()}<p class="wb"><b>رفيقتكِ:</b> <span id="covB">${welc()}</span></p></div>
@@ -763,7 +763,7 @@ function loadJS(u){return new Promise((ok,no)=>{if(document.querySelector(`scrip
 const pv=v=>`<div class="v">${esc(v)||'&nbsp;'}</div>`;
 function printPages(X){
  const P=[];const hd=s=>`<div style="color:#86652E;font-weight:700">${s.n}</div><h2>${s.t}</h2><div class="k">الهدف من النشاط:</div><div>${s.goal}</div><div class="k">التعليمات:</div><div>${s.ins.join('<br>')}</div>`;
- P.push(`<div style="text-align:center;padding-top:160px"><div style="color:#646E5E">- مفكرة الأنشطة التفاعلية ✓ -</div><h1 style="font-size:46px;margin:10px 0">مخيم التدبر مع قنوان</h1><div style="font-size:24px;color:#A85560;font-family:'Tajawal'">(موسم البذور)</div><div style="margin:30px auto;width:fit-content">${plant(doneN(X),170).replace(/var\(--sageS\)/g,'#E3ECDF')}</div><div style="font-size:20px">الطالبة: <b>${esc(X.name)||'..................'}</b></div></div>`);
+ P.push(`<div style="text-align:center;padding-top:160px"><div style="color:#646E5E">- مفكرة الأنشطة التفاعلية -</div><h1 style="font-size:46px;margin:10px 0">مخيم التدبر مع قنوان</h1><div style="font-size:24px;color:#A85560;font-family:'Tajawal'">(موسم البذور)</div><div style="margin:30px auto;width:fit-content">${plant(doneN(X),170).replace(/var\(--sageS\)/g,'#E3ECDF')}</div><div style="font-size:20px">الطالبة: <b>${esc(X.name)||'..................'}</b></div></div>`);
  P.push(`<h2>أهداف دفتر الأنشطة:</h2>${GOALS.map((g,i)=>`<p>${i+1}. ${g}</p>`).join('')}`);
  const box=n=>{const c={sage:'#4F7351',pink:'#A85560',gold:'#86652E',sky:'#3A6B88',lav:'#66578C'}[n.c];const bg={sage:'#E3ECDF',pink:'#F8E3E3',gold:'#F5EBD7',sky:'#E2EFF6',lav:'#ECE7F6'}[n.c];
   return `<div style="position:absolute;left:${n.x}%;top:${n.y}%;transform:translate(-50%,-50%);border:2px ${n.p&&n.p!=='c'?'dashed':'solid'} ${c};background:${n.p===null?c:bg};color:${n.p===null?'#fff':'#2F3A31'};border-radius:14px;padding:5px 9px;font-size:${n.p===null?15:12}px;max-width:130px;text-align:center;line-height:1.35">${n.s?`<span style="color:${c}">${esc(n.s)} </span>`:''}<b>${esc(n.t)}</b>${fill(n.d)?`<div style="font-size:11px;font-weight:400;margin-top:2px">${esc(n.d)}</div>`:''}</div>`};
